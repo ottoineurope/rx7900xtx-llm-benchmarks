@@ -1,0 +1,13 @@
+backend,stage,exit_code,elapsed_seconds,status
+Vulkan,configure,0,2.0,SUCCESS
+Vulkan,build,0,50.06,SUCCESS
+Vulkan,linked-libraries,0,1.01,SUCCESS
+Vulkan,device-probe,1,1.0,ENUMERATED_GPU_BUT_LAUNCHER_REJECTED_EMPTY_FILTER
+Vulkan,isolated-timing,,,NOT_EXECUTED
+Vulkan,numeric-correctness,,,NOT_EXECUTED
+ROCm,configure,0,2.0,SUCCESS
+ROCm,build,0,230.22,SUCCESS
+ROCm,linked-libraries,0,1.01,SUCCESS
+ROCm,device-probe,1,1.0,ENUMERATED_GPU_BUT_LAUNCHER_REJECTED_EMPTY_FILTER
+ROCm,isolated-timing,,,NOT_EXECUTED
+ROCm,numeric-correctness,,,NOT_EXECUTED

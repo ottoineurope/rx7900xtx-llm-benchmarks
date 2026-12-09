@@ -1,0 +1,16 @@
+backend,job,exit_code,status,elapsed_s
+Vulkan,Vulkan-linked-libraries,0,PASS,1.0
+Vulkan,Vulkan-enumeration,1,GPU_ENUMERATED_EMPTY_FILTER_EXPECTED,1.0
+Vulkan,Vulkan-perf-1,0,PASS,6.01
+Vulkan,Vulkan-perf-2,0,PASS,6.01
+Vulkan,Vulkan-perf-3,0,PASS,6.01
+Vulkan,Vulkan-correctness-exact,1,NO_MATCHING_STOCK_CASE_NOT_ASSESSED,1.0
+Vulkan,Vulkan-correctness-small,0,PASS,1.0
+Vulkan,Vulkan-profile,0,PASS,6.01
+ROCm,ROCm-linked-libraries,0,PASS,1.0
+ROCm,ROCm-enumeration,1,GPU_ENUMERATED_EMPTY_FILTER_EXPECTED,1.0
+ROCm,ROCm-perf-1,0,PASS,6.01
+ROCm,ROCm-perf-2,0,PASS,7.01
+ROCm,ROCm-perf-3,0,PASS,6.01
+ROCm,ROCm-correctness-exact,1,NO_MATCHING_STOCK_CASE_NOT_ASSESSED,1.0
+ROCm,ROCm-correctness-small,0,PASS,1.0
