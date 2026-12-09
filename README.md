@@ -145,3 +145,14 @@ The revised monitor considered swap activity alongside RAM headroom and sustaine
 These are selected, allowlisted numeric and configuration fields from the final saved experiment reports, not raw inference transcripts. Blank fields mean not recorded or not applicable, not zero. Earlier superseded runs, source documents, prompts, responses, full logs, local paths and personal information are not distributed. The original harness and exact frozen evidence/questions are not included, so this is a transparent results summary rather than a turnkey reproduction package. The synthetic and real-document phases used different prompts and scoring rules and must not be pooled.  
 [Inference projects:](https://github.com/multilexsum/dataset "https://github.com/multilexsum/dataset") [llama.cpp,](https://github.com/ggml-org/llama.cpp "https://github.com/ggml-org/llama.cpp") [Ollama. No third-party dataset or model weights are redistributed here.](https://github.com/ollama/ollama "https://github.com/ollama/ollama")  
 Feedback is welcome on AMD backend performance, long-context memory placement, structured output constraints and reliable task-specific evaluation.  
+
+
+## December 2026 - RDNA 3 profiling follow-up
+
+Following technical feedback from the llama.cpp community, I completed isolated matrix multiplication tests alongside Vulkan and ROCm operation profiling.
+
+Q6_K exhibited a particularly large isolated performance gap, with ROCm delivering 48.66% higher throughput for the tested matrix dimensions.
+
+[Read the complete profiling report and results](./rdna3-profiling/README.md)
+
+The report includes reproduction commands, individual measurements, numerical correctness results, profiling traces and experimental limitations.
